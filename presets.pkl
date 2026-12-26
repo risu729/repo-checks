@@ -1,9 +1,9 @@
 /// Shared hk preset for risu729 projects.
 /// Consumers amend it from the package of a release (see README.md), then set
 /// `steps = helpers.pick(...)` in `hk.pkl`.
-amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.19.0/hk@2.19.0#/Config.pkl"
 
-min_hk_version = "2.18.0"
+min_hk_version = "2.19.0"
 
 // A check-only step can pass on a file before a later step's fix rewrites it. Check such files
 // again after the fixes instead of letting the rewritten file through unchecked.
