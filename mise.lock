@@ -349,10 +349,10 @@ backend = "npm:cf"
 specifiers = ["1.4.0"]
 
 [[tools."npm:renovate"]]
-version = "45.56.2"
-aube = { path = ".mise/locks/npm-renovate/45.56.2~aa673d8d", digest = "sha256:38e14f030c51f5c7ac8ba55e9abb2614c01974f518651149d6d618488b6adcdf" }
+version = "45.56.4"
+aube = { path = ".mise/locks/npm-renovate/45.56.4~aa673d8d", digest = "sha256:df8d917d280d6e3491106c96aeead6c61d1fe1ded1db5dc08071995fbe267159" }
 backend = "npm:renovate"
-specifiers = ["45.56.2"]
+specifiers = ["45.56.4"]
 
 [tools."npm:renovate".options]
 trust_policy_excludes = '["@yarnpkg/libzip@3.2.2"]'
